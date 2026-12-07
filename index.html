@@ -209,10 +209,9 @@ h2 em,h1 em,h3 em{font-style:italic;color:var(--bronze)}
 .quote{margin-top:88px;display:grid;grid-template-columns:1fr 1fr;gap:64px;padding-top:56px;border-top:1px solid var(--line)}
 .quote p{font-family:var(--serif);font-size:clamp(24px,2.2vw,32px);line-height:1.3;color:var(--ink)}
 .quote p+p{font-style:italic;color:var(--bronze)}
-#problem .quote{background:var(--night);padding:56px 64px;border-top:0}
-#problem .quote p{color:var(--ivory)}
-#problem .quote p+p{color:var(--gold)}
-@media(max-width:760px){#problem .quote{padding:36px 28px}}
+#problem-quote .quote{margin-top:0;padding-top:0;border-top:0}
+#problem-quote .quote p{color:var(--ivory)}
+#problem-quote .quote p+p{color:var(--gold)}
 
 /* 02 SERVICE */
 .service{display:grid;grid-template-columns:.85fr 1.15fr;gap:96px;align-items:start}
@@ -410,6 +409,10 @@ footer .logo{color:var(--ivory);font-size:17px}
       <div class="card"><span class="n">02</span><h3>Returns</h3><p>Shoppers see how a piece looks on them before it is shipped.</p></div>
       <div class="card"><span class="n">03</span><h3>Loyalty</h3><p>Try-on works like a game: shoppers come back to your site again and again.</p></div>
     </div>
+  </div>
+</section>
+<section class="sec dark on-dark" id="problem-quote">
+  <div class="wrap">
     <div class="quote">
       <p>Try-on technology is easy to get. The output is full of errors in the details: the wrong collar, the wrong length, a lining that is not there.</p>
       <p>That is why many brands are afraid to put try-on on their shop: it may show their pieces wrong.</p>
