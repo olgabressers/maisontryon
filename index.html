@@ -177,7 +177,8 @@ h2 em,h1 em,h3 em{font-style:italic;color:var(--bronze)}
 .about .lead{margin-bottom:44px}
 #about{padding:44px 0}
 #about .about{grid-template-columns:1fr 1.25fr;gap:0 80px;align-items:start}
-#about .about>.label,#about .about>h2{grid-column:1/-1}
+#about .ttl{grid-column:1/-1;display:flex;align-items:center;gap:32px;margin-bottom:20px}
+#about .ttl h2,#about .ttl .label{margin:0}
 #about .facts{border-top:0}
 #about .fact:first-child{padding-top:4px}
 #about h2{margin-bottom:20px}
@@ -398,8 +399,7 @@ footer .logo{color:var(--ivory);font-size:17px}
 <!-- ABOUT -->
 <section class="sec ivory" id="about">
   <div class="wrap about">
-    <span class="label">06 &nbsp;Maison Try-On</span>
-    <h2>About <em>us</em></h2>
+    <div class="ttl"><h2>About <em>us</em></h2><span class="label">06 &nbsp;Maison Try-On</span></div>
     <div>
       <p class="lead">Our team brings more than fifteen years in premium fashion and luxury, across global sportswear leaders and luxury maisons. We guide fashion brands from the first piece to every new collection, from setup to final review, combining a deep understanding of fashion, lifestyle and luxury with fashion tech. Our mission is to help brands convert more online, reduce returns and build brand loyalty.</p>
     </div>
