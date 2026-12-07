@@ -1,6 +1,6 @@
 # Maison Try-On
 
-> AI virtual try-on for fashion brands, set up for every collection.
+> Virtual try-on for fashion brands, set up for every collection.
 
 We connect virtual try-on to your online shop as a service: instructions for every item, automated testing, a manual review, and each new collection set up for you.
 
