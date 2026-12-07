@@ -206,6 +206,17 @@ h2 em,h1 em,h3 em{font-style:italic;color:var(--bronze)}
 .card .n{display:block;font-family:var(--serif);font-size:64px;line-height:1;color:var(--bronze);margin-bottom:28px}
 .card h3{font-size:34px;line-height:1.05;margin-bottom:14px}
 .card p{color:var(--soft)}
+#pricing .example{margin-top:56px;display:grid;grid-template-columns:.85fr 1.15fr;gap:0 96px;border-top:1px solid var(--gold);padding-top:44px}
+#pricing .ex-head .tag{display:block;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+#pricing .ex-head h3{font-size:40px;line-height:1.05;margin-bottom:14px}
+#pricing .ex-head p{color:var(--mist)}
+#pricing .ex-rows>div{display:grid;grid-template-columns:1.1fr 1.2fr .8fr;gap:16px;padding:14px 0;border-bottom:1px solid rgba(244,239,231,.18);align-items:baseline}
+#pricing .ex-rows dt{font-family:var(--serif);font-size:22px}
+#pricing .ex-rows dd{color:var(--mist)}
+#pricing .ex-rows dd:last-child{font-family:var(--serif);font-size:22px;color:var(--ivory);text-align:right}
+#pricing .ex-rows .sum dt,#pricing .ex-rows .sum dd:last-child{color:var(--gold)}
+#pricing .ex-src{grid-column:2;margin-top:16px;font-size:15px;color:var(--mist)}
+@media(max-width:760px){#pricing .example{grid-template-columns:1fr;gap:24px}#pricing .ex-rows>div{grid-template-columns:1fr auto}#pricing .ex-rows dd:nth-child(2){display:none}#pricing .ex-src{grid-column:1}}
 #pricing .card{background:var(--night2);border-top-color:var(--gold)}
 #pricing .card .n{color:var(--gold)}
 #pricing .card p{color:var(--mist)}
@@ -558,6 +569,18 @@ footer .logo{color:var(--ivory);font-size:17px}
       <div class="card"><span class="n">&euro;500</span><h3>Onboarding</h3><p>One-off. We connect the try-on to your online shop.</p></div>
       <div class="card"><span class="n">&euro;10</span><h3>Collection set-up</h3><p>Per piece. Every piece of each new collection fitted true to life.</p></div>
       <div class="card"><span class="n">&euro;0.15</span><h3>Per try-on</h3><p>You pay only for the try-ons your shoppers make.</p></div>
+    </div>
+    <div class="example">
+      <div class="ex-head"><span class="tag">Case example</span><h3>A fashion <em>brand</em></h3><p>One new collection, apparel only. About 29,500 visits a month.</p></div>
+      <dl class="ex-rows">
+        <div><dt>Onboarding</dt><dd>One-off</dd><dd>&euro;500</dd></div>
+        <div><dt>Collection set-up</dt><dd>About 81 pieces &times; &euro;10</dd><dd>&euro;810</dd></div>
+        <div class="sum"><dt>Total to start</dt><dd></dd><dd>&euro;1,310</dd></div>
+        <div><dt>Try-ons, 1% of visits</dt><dd>295 a month &times; &euro;0.15</dd><dd>&euro;44 a month</dd></div>
+        <div><dt>Try-ons, 5% of visits</dt><dd>1,475 a month &times; &euro;0.15</dd><dd>&euro;221 a month</dd></div>
+        <div><dt>Try-ons, 10% of visits</dt><dd>2,950 a month &times; &euro;0.15</dd><dd>&euro;443 a month</dd></div>
+      </dl>
+      <p class="ex-src">Visits: Similarweb estimate, October 2026. Pieces: estimated from the share of apparel in the brand&rsquo;s online shop.</p>
     </div>
   </div>
 </section>
