@@ -206,6 +206,9 @@ h2 em,h1 em,h3 em{font-style:italic;color:var(--bronze)}
 .card .n{display:block;font-family:var(--serif);font-size:64px;line-height:1;color:var(--bronze);margin-bottom:28px}
 .card h3{font-size:34px;line-height:1.05;margin-bottom:14px}
 .card p{color:var(--soft)}
+#pricing .card{background:var(--night2);border-top-color:var(--gold)}
+#pricing .card .n{color:var(--gold)}
+#pricing .card p{color:var(--mist)}
 .quote{margin-top:88px;display:grid;grid-template-columns:1fr 1fr;gap:64px;padding-top:56px;border-top:1px solid var(--line)}
 .quote p{font-family:var(--serif);font-size:clamp(24px,2.2vw,32px);line-height:1.3;color:var(--ink)}
 .quote p+p{font-style:italic;color:var(--bronze)}
@@ -264,7 +267,7 @@ h2 em,h1 em,h3 em{font-style:italic;color:var(--bronze)}
 /* 05 CASES */
 .cases{display:grid;grid-template-columns:1fr 1fr;gap:40px}
 .case.wide{grid-column:1/-1}
-.case{background:var(--night2);display:flex;flex-direction:column}
+.case{background:var(--night2);color:var(--ivory);display:flex;flex-direction:column}
 .case .img{display:block;overflow:hidden;aspect-ratio:16/10;background:#fff}
 .case .img img{height:100%;object-fit:cover;transition:transform 1.2s ease}
 .case .img:hover img{transform:scale(1.04)}
@@ -369,6 +372,7 @@ footer .logo{color:var(--ivory);font-size:17px}
     <a href="#cases">Cases</a>
     <a href="#creators">Creators</a>
     <a href="#faq">FAQ</a>
+    <a href="#pricing">Pricing</a>
     <a href="#about">About</a>
   </div>
   <a href="#join" class="btn-line"><span class="long">Request a </span>demo</a>
@@ -421,7 +425,7 @@ footer .logo{color:var(--ivory);font-size:17px}
 </section>
 
 <!-- 02 SERVICE -->
-<section class="sec ivory" id="service">
+<section class="sec" id="service">
   <div class="wrap service">
     <div class="side">
       <span class="label">02 &nbsp;What you get</span>
@@ -452,14 +456,14 @@ footer .logo{color:var(--ivory);font-size:17px}
 </section>
 
 <!-- 04 CASES -->
-<section class="sec dark on-dark" id="cases">
+<section class="sec" id="cases">
   <div class="wrap">
     <div class="head">
       <div><span class="label">04 &nbsp;Cases</span><h2>Where our virtual try-on <em>works</em></h2></div>
       <p class="lead">Used on a US marketplace platform, with Florida Men's Fashion Week and at an Art Basel event in Florida. Brands and influencers have responded well.</p>
     </div>
     <div class="cases">
-      <div class="case">
+      <div class="case on-dark">
         <a href="https://fmfw-ss27.smthg.us/" target="_blank" rel="noopener" class="img"><img src="fmfw-preview.jpg" alt="FMFW SS27 virtual try-on studio" loading="lazy"/></a>
         <div class="body">
           <span class="tag">Florida Men's Fashion Week</span>
@@ -471,7 +475,7 @@ footer .logo{color:var(--ivory);font-size:17px}
           </div>
         </div>
       </div>
-      <div class="case">
+      <div class="case on-dark">
         <a href="https://fmfw-ss27.smthg.us/" target="_blank" rel="noopener" class="img"><img src="fmfw-carousel.jpg" alt="Virtual try-on shown at an Art Basel event in Florida" loading="lazy"/></a>
         <div class="body">
           <span class="tag">Art Basel, Florida</span>
@@ -543,11 +547,26 @@ footer .logo{color:var(--ivory);font-size:17px}
   </div>
 </section>
 
+<!-- 07 PRICING -->
+<section class="sec dark on-dark" id="pricing">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="label">07 &nbsp;Pricing</span><h2>Virtual try-on <em>pricing</em></h2></div>
+      <span></span>
+    </div>
+    <div class="trio">
+      <div class="card"><span class="n">&euro;150</span><h3>Onboarding</h3><p>One-off. We connect the try-on to your online shop.</p></div>
+      <div class="card"><span class="n">&euro;10</span><h3>Collection set-up</h3><p>Per piece. Every piece of each new collection fitted true to life.</p></div>
+      <div class="card"><span class="n">&euro;0.15</span><h3>Per try-on</h3><p>You pay only for the try-ons your shoppers make.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ABOUT -->
-<section class="sec ivory" id="about">
+<section class="sec" id="about">
   <div class="wrap about">
     <div>
-      <span class="label">07 &nbsp;Maison Try-On</span>
+      <span class="label">08 &nbsp;Maison Try-On</span>
       <h2>About <em>us</em></h2>
       <p class="lead">Our team brings more than fifteen years in premium fashion and luxury, across global sportswear leaders and luxury maisons. We guide fashion brands from the first piece to every new collection, from setup to final review, combining a deep understanding of fashion, lifestyle and luxury with fashion tech. Our mission is to help brands convert more online, reduce returns and build brand loyalty.</p>
     </div>
