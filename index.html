@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="robots" content="noindex, nofollow"/>
+<title>Maison Try-On</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='%23F4EFE7' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ivory:#F4EFE7;--paper:#FBF8F3;--ink:#111111;--soft:#2A2724;--muted:#5E574F;
+  --line:#D9D1C5;--bronze:#8C6A43;--night:#0E0D0C;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',Helvetica,Arial,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:16px;line-height:1.65;background:var(--paper);color:var(--ink);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto 0;z-index:100;height:84px;padding:0 56px;display:flex;align-items:center;justify-content:space-between;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(251,248,243,.97);border-bottom-color:var(--line)}
+.logo{font-family:var(--serif);font-size:22px;font-weight:500;letter-spacing:6px;text-transform:uppercase;text-decoration:none;color:var(--ink)}
+.nav-links{display:flex;align-items:center;gap:40px}
+.nav-links a{font-size:13px;font-weight:500;letter-spacing:3px;text-transform:uppercase;text-decoration:none;color:var(--ink)}
+.nav-links a:hover{color:var(--bronze)}
+
+/* BUTTONS */
+.btn,.btn-line{display:inline-block;font-family:var(--sans);font-size:13px;font-weight:500;letter-spacing:3.5px;text-transform:uppercase;text-decoration:none;padding:20px 44px;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+.btn{background:var(--ink);color:var(--ivory);border:1px solid var(--ink)}
+.btn:hover{background:var(--bronze);border-color:var(--bronze)}
+.btn-line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.on-dark .btn{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}
+.on-dark .btn:hover{background:var(--bronze);border-color:var(--bronze);color:var(--ivory)}
+.on-dark .btn-line{color:var(--ivory);border-color:var(--ivory)}
+.on-dark .btn-line:hover{background:var(--ivory);color:var(--ink)}
+.btns{display:flex;gap:16px;flex-wrap:wrap}
+
+/* TYPE */
+.label{display:block;font-size:13px;font-weight:500;letter-spacing:5px;text-transform:uppercase;color:var(--bronze);margin-bottom:22px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:inherit}
+h2{font-size:clamp(34px,4vw,56px);line-height:1;letter-spacing:-1px}
+h2 em,h1 em{font-style:italic;color:var(--bronze)}
+.big{font-family:var(--serif);font-size:clamp(21px,1.9vw,26px);line-height:1.3;color:var(--soft)}
+.big em{font-style:italic}
+
+.wrap{max-width:1280px;margin:0 auto;padding:0 56px}
+.sec{padding:88px 0}
+
+/* HERO */
+.hero{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;background:var(--ivory)}
+.hero-text{display:flex;flex-direction:column;justify-content:center;padding:140px 72px 72px 56px;max-width:720px;margin-left:auto;width:100%}
+.hero h1{font-size:clamp(48px,6vw,88px);line-height:.92;letter-spacing:-2px;margin-bottom:34px}
+.hero p{font-size:18px;line-height:1.6;color:var(--soft);max-width:520px;margin-bottom:44px}
+.hero-img{display:flex;align-items:center;justify-content:center;padding:140px 56px 72px 0}
+.hero-img .frame{width:100%;max-width:620px;box-shadow:0 50px 90px -40px rgba(17,17,17,.35)}
+
+/* HEAD ROW */
+.head{display:grid;grid-template-columns:150px 1fr;gap:40px;margin-bottom:60px;align-items:start}
+.num{font-family:var(--serif);font-size:56px;line-height:.85;color:var(--bronze);font-style:italic}
+
+/* PROBLEM */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:88px;align-items:start}
+.frame{background:var(--paper);padding:22px;border:1px solid var(--line)}
+.caption{display:flex;justify-content:space-between;padding-top:18px;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+
+/* WHAT YOU GET */
+.ivory{background:var(--ivory)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.col{padding:44px 40px 8px 0}
+.col+.col{padding-left:40px;border-left:1px solid var(--line)}
+.col .rn{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--bronze);margin-bottom:22px;display:block}
+.col h3{font-size:26px;line-height:1.1;margin-bottom:18px}
+.col p{color:var(--soft)}
+
+/* DEMO */
+.steps{list-style:none;counter-reset:s;margin:40px 0 48px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:70px 1fr;align-items:baseline;padding:24px 0;border-top:1px solid var(--line);font-size:17px;color:var(--soft)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s,upper-roman);font-family:var(--serif);font-style:italic;font-size:22px;color:var(--bronze)}
+
+/* CASES */
+.dark{background:var(--night);color:var(--ivory)}
+.dark .label{color:#C2A27C}
+.dark h2 em{color:#C2A27C}
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.case-img{display:block;overflow:hidden;margin-bottom:30px;aspect-ratio:4/5}
+.case-img img{height:100%;object-fit:cover;object-position:center 25%;transition:transform 1.2s ease}
+.case-img:hover img{transform:scale(1.04)}
+.case{border-top:1px solid rgba(244,239,231,.35);padding-top:40px}
+.shot{display:block;background:var(--paper);padding:14px;margin-bottom:34px;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);transition:transform .5s}
+.shot:hover{transform:translateY(-6px)}
+.case h3{font-size:32px;line-height:1.05;margin-bottom:12px}
+.case p{font-size:17px;color:#D8D0C4;margin-bottom:30px;max-width:460px}
+
+/* CTA */
+.cta{text-align:center}
+.cta h2{margin-bottom:22px}
+.cta .big{max-width:720px;margin:0 auto 52px}
+.form{display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px 36px;max-width:1000px;margin:0 auto;text-align:left}
+.field label{display:block;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.field input,.field select{width:100%;padding:12px 0 14px;border:0;border-bottom:1px solid var(--ink);background:transparent;font-family:var(--sans);font-size:16px;color:var(--ink);outline:none;border-radius:0;-webkit-appearance:none;appearance:none}
+.field select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23111' stroke-width='1.3'/%3E%3C/svg%3E") right 4px center no-repeat}
+.field input:focus,.field select:focus{border-bottom-color:var(--bronze)}
+.form .send{grid-column:1/-1;text-align:center;margin-top:20px}
+.ok{font-family:var(--serif);font-size:24px;font-style:italic;color:var(--bronze);margin-top:10px}
+
+.pilot{text-align:center}
+.pilot h2{margin-bottom:40px}
+.pilot .btns{justify-content:center}
+footer{background:var(--night);color:#D8D0C4;padding:34px 56px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:14px}
+footer .logo{color:var(--ivory);font-size:17px}
+
+.back-to-top{position:fixed;right:26px;bottom:26px;width:50px;height:50px;border:1px solid var(--ink);background:var(--paper);color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:17px;text-decoration:none;z-index:200;opacity:0;pointer-events:none;transition:opacity .3s,background .3s,color .3s}
+.back-to-top.show{opacity:1;pointer-events:auto}
+.back-to-top:hover{background:var(--ink);color:var(--ivory)}
+
+@media(max-width:1000px){
+  .nav{padding:0 20px;height:70px}.nav-links a:not(.btn-line){display:none}
+  .nav-links .btn-line{padding:12px 18px;font-size:13px;letter-spacing:2px}
+  .wrap{padding:0 20px}
+  .sec{padding:64px 0}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-text{padding:120px 20px 52px;max-width:none}
+  .hero-img{padding:0 20px 56px}
+  .head{grid-template-columns:1fr;gap:14px;margin-bottom:40px}
+  .num{font-size:42px}
+  .split,.cases{grid-template-columns:1fr;gap:48px}
+  .cols{grid-template-columns:1fr}
+  .col,.col+.col{padding:34px 0;border-left:0}
+  .col+.col{border-top:1px solid var(--line)}
+  .form{grid-template-columns:1fr}
+  footer{padding:26px 20px}
+}
+@media(max-width:600px){
+  .logo{font-size:16px;letter-spacing:4px}
+  .btns .btn,.btns .btn-line,.form .btn{width:100%;text-align:center}
+  .frame{padding:12px}
+  .back-to-top{width:42px;height:42px;right:16px;bottom:16px}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="#" class="logo">Maison Try-On</a>
+  <div class="nav-links">
+    <a href="#problem">The problem</a>
+    <a href="#what">What you get</a>
+    <a href="#why">Why us</a>
+    <a href="#creators">Creators</a>
+    <a href="#cases">Cases</a>
+    <a href="#about">About</a>
+    <a href="#join" class="btn-line">Request a demo</a>
+  </div>
+</nav>
+
+<!-- HERO: THE OFFER -->
+<header class="hero">
+  <div class="hero-text">
+    <span class="label">Virtual try-on for fashion brands, set up for every collection.</span>
+    <h1>Maison<br><em>Try-On</em></h1>
+    <p>We connect virtual try-on to your shop as a service: instructions for every item, automated testing, a manual review, and each new collection set up for you.</p>
+    <div class="btns">
+      <a href="#join" class="btn">Request a demo</a>
+      <a href="#cases" class="btn-line">The cases</a>
+    </div>
+  </div>
+  <div class="hero-img"><div class="frame"><img src="https://framerusercontent.com/images/HwZR31uo47ioGM7HdmLjrcCaro.jpg" alt="Own photo plus piece gives the try-on"/><div class="caption"><span>Photo + piece</span><span>Try-on</span></div></div></div>
+</header>
+
+<!-- I THE PROBLEM -->
+<section class="sec" id="problem">
+  <div class="wrap">
+    <div class="head"><span class="num">I</span><div><span class="label">The problem</span><h2>The problem we solve <em>for brands</em></h2></div></div>
+    <p class="big" style="margin-bottom:44px">Online fashion retail keeps running into the same three problems. Virtual try-on solves them faster and at a lower cost.</p>
+    <div class="cols" style="margin-bottom:72px">
+      <div class="col"><h3>Conversion</h3><p>Shoppers see your piece on their own body before they buy.</p></div>
+      <div class="col"><h3>Returns</h3><p>Shoppers see how a piece looks on them before it is shipped.</p></div>
+      <div class="col"><h3>Loyalty</h3><p>Try-on works like a game: shoppers come back to your site again and again.</p></div>
+    </div>
+    <div class="split">
+      <p class="big">Try-on technology is easy to get. The output is full of errors in the details: the wrong collar, the wrong length, a lining that is not there.</p>
+      <p class="big">That is why many brands are afraid to put try-on on their shop: it may show their pieces wrong.</p>
+    </div>
+  </div>
+</section>
+
+<!-- II WHAT YOU GET -->
+<section class="sec ivory" id="what">
+  <div class="wrap">
+    <div class="head"><span class="num">II</span><div><span class="label">What you get</span><h2>A service, <em>not just software</em></h2></div></div>
+    <div class="cols">
+      <div class="col"><h3>Connected to your shop</h3><p>We connect the try-on to your shop. Your shoppers see your pieces on their own body.</p></div>
+      <div class="col"><h3>Instructions for every item</h3><p>Each piece gets its own instructions and limits: collar, length, fit, details.</p></div>
+      <div class="col"><h3>Every new collection</h3><p>Each time a collection comes out, we set it up for you. Your team does not have to.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- III WHY BETTER -->
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="head"><span class="num">III</span><div><span class="label">Why us</span><h2>Better than what is <em>on the market</em></h2></div></div>
+    <div class="cols">
+      <div class="col"><h3>Tested, then reviewed</h3><p>Every item is tested automatically. Then a person checks the results and fixes what is off.</p></div>
+      <div class="col"><h3>Easy to install, true to the model</h3><p>Most try-on solutions are complicated to install and distort the models. We connect ours to your shop and write instructions for each piece.</p></div>
+      <div class="col"><h3>Lower cost</h3><p>It costs less than what brands spend today on conversion, returns and loyalty.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- IV FOR CREATORS -->
+<section class="sec ivory" id="creators">
+  <div class="wrap">
+    <div class="head"><span class="num">IV</span><div><span class="label">For your creators</span><h2>Content without <em>samples</em></h2></div></div>
+    <div class="cols">
+      <div class="col"><h3>No samples, no seeding</h3><p>Give your creators and influencers the try-on and they make content with it.</p></div>
+      <div class="col"><h3>Lower seeding cost</h3><p>No physical samples to produce or send.</p></div>
+      <div class="col"><h3>Faster and more sustainable</h3><p>Content is made faster, and no samples travel.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- IV CASES -->
+<section class="sec dark on-dark" id="cases">
+  <div class="wrap">
+    <div class="head"><span class="num">V</span><div><span class="label">Cases</span><h2>Where it <em>works</em></h2></div></div>
+    <p class="big" style="color:#D8D0C4;margin-bottom:56px;max-width:860px">Used on a US marketplace platform, with Florida Men's Fashion Week and at an Art Basel event in Florida. Brands and influencers have responded well.</p>
+    <div class="cases">
+      <div class="case">
+        <a href="https://fmfw-ss27.smthg.us/" target="_blank" rel="noopener" class="shot"><img src="fmfw-preview.jpg" alt="FMFW SS27 virtual try-on studio"/></a>
+        <h3>FMFW <em>SS27</em></h3>
+        <p>One try-on for a whole fashion show, with the looks of every designer.</p>
+        <div class="btns">
+          <a href="https://fmfw-ss27.smthg.us/" target="_blank" rel="noopener" class="btn">See it live</a>
+          <a href="#join" data-type="Fashion show organiser" class="btn-line reg">For your show</a>
+        </div>
+      </div>
+      <div class="case">
+        <h3>smthg</h3>
+        <p>Virtual try-on on a US marketplace platform.</p>
+        <div class="btns"><a href="https://smthg.us/" target="_blank" rel="noopener" class="btn">See it live</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="sec cta ivory" id="join">
+  <div class="wrap">
+    <span class="label">Request a demo</span>
+    <h2>Your piece,<br><em>on your page.</em></h2>
+    <p class="big">Leave your shop link and email. We copy one of your product pages, add the try-on, and send you the link.</p>
+    <form class="form" id="reg" action="https://formspree.io/f/maqanlan" method="POST">
+      <input type="hidden" name="_subject" value="Maison Try-On demo request"/>
+      <input type="hidden" name="source" value="virtual-try-on brands page"/>
+      <div class="field"><label for="regtype">I am</label>
+        <select name="type" id="regtype" required>
+          <option value="Brand">A fashion brand</option>
+          <option value="Fashion show organiser">A fashion show organiser</option>
+        </select></div>
+      <div class="field"><label for="web">Shop link</label><input type="url" id="web" name="website" placeholder="https://" required/></div>
+      <div class="field"><label for="em">Email</label><input type="email" id="em" name="email" required/></div>
+      <div class="send"><button class="btn" type="submit">Send</button></div>
+    </form>
+    <p class="ok" id="ok" hidden>Thank you. We will send you your demo.</p>
+  </div>
+</section>
+
+<!-- PILOT -->
+<section class="sec dark on-dark pilot" id="pilot">
+  <div class="wrap">
+    <span class="label">Pilot</span>
+    <h2>A Fish Named <em>Fred</em></h2>
+    <div class="btns"><a href="https://afishnamedfred.com/" target="_blank" rel="noopener" class="btn-line">Visit A Fish Named Fred</a></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="head"><span></span><div><span class="label">About us</span><h2>Fashion expertise, <em>built in Singapore</em></h2></div></div>
+    <p class="big" style="margin-bottom:44px;max-width:860px">Maison Try-On is part of Investate Group Pte. Ltd. Our team brings experience from fashion, lifestyle, luxury and fashion tech.</p>
+    <div class="cols">
+      <div class="col"><h3>Fashion and luxury</h3><p>Experience across fashion, lifestyle and luxury brands, and in fashion tech.</p></div>
+      <div class="col"><h3>Developed in Singapore</h3><p>Our technology is developed in Singapore.</p></div>
+      <div class="col"><h3>Europe and the US</h3><p>Our solutions are applied for brands in Europe and the US.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer style="border-top:1px solid rgba(244,239,231,.18)">
+  <span class="logo">Maison Try-On</span>
+  <span>&copy; All rights reserved. Maison Try-On is part of INVESTATE GROUP PTE. LTD., 68 Circular Road #02-01, Singapore.</span>
+  <span>Imagery and models on this site are AI-generated.</span>
+</footer>
+
+<a href="#" class="back-to-top" aria-label="Back to top">&uarr;</a>
+<script>
+(function(){
+  var b=document.querySelector('.back-to-top'),n=document.getElementById('nav');
+  function f(){var y=window.scrollY;b.classList.toggle('show',y>400);n.classList.toggle('solid',y>40)}
+  window.addEventListener('scroll',f);f();
+  var sel=document.getElementById('regtype');
+  document.querySelectorAll('.reg').forEach(function(a){a.addEventListener('click',function(){sel.value=a.getAttribute('data-type')})});
+  var form=document.getElementById('reg'),ok=document.getElementById('ok');
+  form.addEventListener('submit',function(e){e.preventDefault();var btn=form.querySelector('button');btn.disabled=true;
+    fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}}).then(function(r){
+      if(r.ok){form.hidden=true;ok.hidden=false}else{btn.disabled=false;alert('Sending failed. Please try again.')}
+    }).catch(function(){btn.disabled=false;alert('Sending failed. Please try again.')});});
+  b.addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:'smooth'})});
+})();
+</script>
+</body>
+</html>
