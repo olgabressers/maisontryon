@@ -231,6 +231,10 @@ h2 em,h1 em,h3 em{font-style:italic;color:var(--bronze)}
 .why .n{display:block;font-family:var(--serif);font-size:20px;letter-spacing:2px;color:var(--gold);margin-bottom:26px}
 .why h3{font-size:34px;line-height:1.08;margin-bottom:18px}
 .why p{color:var(--mist)}
+#why .rows{border-top-color:var(--gold)}
+#why .row{border-bottom-color:rgba(244,239,231,.18)}
+#why .row .n{color:var(--gold)}
+#why .row p{color:var(--mist)}
 
 /* 04 CREATORS */
 .creators{display:grid;grid-template-columns:1fr 1fr;gap:96px;align-items:center}
@@ -434,15 +438,15 @@ footer .logo{color:var(--ivory);font-size:17px}
 
 <!-- 03 WHY -->
 <section class="sec dark on-dark" id="why">
-  <div class="wrap">
-    <div class="head">
-      <div><span class="label">03 &nbsp;Why us</span><h2>Better virtual try-on than <em>what is on the market</em></h2></div>
-      <span></span>
+  <div class="wrap service">
+    <div class="side">
+      <span class="label">03 &nbsp;Why us</span>
+      <h2>Better virtual try-on than <em>what is on the market</em></h2>
     </div>
-    <div class="why">
-      <div><span class="n">01</span><h3>Tested, then reviewed</h3><p>Every item is tested automatically. Then a person checks the results and fixes what is off.</p></div>
-      <div><span class="n">02</span><h3>Easy to install, true to the model</h3><p>Most try-on solutions are complicated to install and distort the models. We connect ours to your shop and write instructions for each piece.</p></div>
-      <div><span class="n">03</span><h3>Low investment</h3><p>A small investment that directly brings more sales, fewer returns and more engagement from your shoppers.</p></div>
+    <div class="rows">
+      <div class="row"><span class="n">01</span><div><h3>Tested, then reviewed</h3><p>Every item is tested automatically. Then a person checks the results and fixes what is off.</p></div></div>
+      <div class="row"><span class="n">02</span><div><h3>Easy to install, true to the model</h3><p>Most try-on solutions are complicated to install and distort the models. We connect ours to your shop and write instructions for each piece.</p></div></div>
+      <div class="row"><span class="n">03</span><div><h3>Low investment</h3><p>A small investment that directly brings more sales, fewer returns and more engagement from your shoppers.</p></div></div>
     </div>
   </div>
 </section>
