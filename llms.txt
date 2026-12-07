@@ -1,0 +1,22 @@
+# Maison Try-On
+
+> Virtual try-on for fashion brands, set up for every collection.
+
+We connect virtual try-on to your shop as a service: instructions for every item, automated testing, a manual review, and each new collection set up for you.
+
+## What you get
+- Connected to your shop: shoppers see your pieces on their own body.
+- Instructions for every item: collar, length, fit, details.
+- Every new collection set up for you.
+- Every item is tested automatically, then a person checks the results.
+- For creators: content without physical samples or seeding.
+
+## Cases
+- Florida Men's Fashion Week SS27: one try-on for a whole fashion show: https://fmfw-ss27.smthg.us/
+- smthg: virtual try-on on a US marketplace platform: https://smthg.us/
+
+## About
+Maison Try-On is part of Investate Group Pte. Ltd., 68 Circular Road #02-01, Singapore. Technology developed in Singapore, applied for brands in Europe and the US.
+
+## Pages
+- [Home](https://maisontryon.com/)
