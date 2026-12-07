@@ -1,22 +1,64 @@
 # Maison Try-On
 
-> Virtual try-on for fashion brands, set up for every collection.
+> AI virtual try-on for fashion brands, set up for every collection.
 
-We connect virtual try-on to your shop as a service: instructions for every item, automated testing, a manual review, and each new collection set up for you.
+We connect virtual try-on to your online shop as a service: instructions for every item, automated testing, a manual review, and each new collection set up for you.
+
+## The problem we solve for fashion brands
+- Conversion: shoppers see your piece on their own body before they buy.
+- Returns: shoppers see how a piece looks on them before it is shipped.
+- Loyalty: try-on works like a game: shoppers come back to your site again and again.
+
+Try-on technology is easy to get. The output is full of errors in the details: the wrong collar, the wrong length, a lining that is not there.
 
 ## What you get
-- Connected to your shop: shoppers see your pieces on their own body.
+- Connected to your online shop: your shoppers see your pieces on their own body.
 - Instructions for every item: collar, length, fit, details.
-- Every new collection set up for you.
-- Every item is tested automatically, then a person checks the results.
-- For creators: content without physical samples or seeding.
+- Every new collection: each time a collection comes out, we set it up for you.
+
+## Why us
+- Tested, then reviewed: every item is tested automatically, then a person checks the results and fixes what is off.
+- Easy to install, true to the model.
+- Lower cost: it costs less than what brands spend today on conversion, returns and loyalty.
+
+## For creators
+Give your creators and influencers the try-on and they make content with it. No physical samples to produce or send.
 
 ## Cases
-- Florida Men's Fashion Week SS27: one try-on for a whole fashion show: https://fmfw-ss27.smthg.us/
-- smthg: virtual try-on on a US marketplace platform: https://smthg.us/
+- US marketplace platform (smthg): https://smthg.us/
+- Florida Men's Fashion Week SS27: one try-on for a whole fashion show, with the looks of every designer: https://fmfw-ss27.smthg.us/
+- Art Basel, Florida: the FMFW SS27 try-on, shown at an Art Basel event in Florida.
+
+## FAQ
+
+### What is virtual try-on?
+Shoppers see your piece on their own body before they buy. Their own photo and your piece give the try-on.
+
+### How does virtual try-on help fashion brands?
+It helps with conversion, returns and loyalty. Shoppers see how a piece looks on them before it is shipped, and they come back to your site again and again.
+
+### Why are many brands afraid to use virtual try-on?
+Try-on technology is easy to get. The output is full of errors in the details: the wrong collar, the wrong length, a lining that is not there. It may show their pieces wrong.
+
+### How does Maison Try-On make sure the try-on shows our pieces correctly?
+Each piece gets its own instructions and limits: collar, length, fit, details. Every item is tested automatically. Then a person checks the results and fixes what is off.
+
+### Who sets up a new collection?
+Each time a collection comes out, we set it up for you. Your team does not have to.
+
+### Can creators and influencers use the try-on?
+Yes. Give your creators and influencers the try-on and they make content with it, with no physical samples to produce or send.
+
+### Where has Maison Try-On been used?
+On a US marketplace platform, with Florida Men's Fashion Week and at an Art Basel event in Florida.
+
+### How do I get a demo?
+Leave your shop link and email. We copy one of your product pages, add the try-on, and send you the link.
 
 ## About
-Maison Try-On is part of Investate Group Pte. Ltd., 68 Circular Road #02-01, Singapore. Technology developed in Singapore, applied for brands in Europe and the US.
+Our team brings more than fifteen years in premium fashion and luxury, across global sportswear leaders and luxury maisons. Our solutions are applied for brands in Europe, the US and Asia. Technology developed in Singapore. Local hub: Amsterdam. Maison Try-On is part of Investate Group Pte. Ltd., 68 Circular Road #02-01, Singapore.
 
 ## Pages
 - [Home](https://maisontryon.com/)
+- [FAQ](https://maisontryon.com/#faq)
+- [Request a demo](https://maisontryon.com/#join)
