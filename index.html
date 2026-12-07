@@ -214,7 +214,9 @@ h2 em,h1 em,h3 em{font-style:italic;color:var(--bronze)}
 #pricing .ex-rows dt{font-family:var(--serif);font-size:22px}
 #pricing .ex-rows dd{color:var(--mist)}
 #pricing .ex-rows dd:last-child{font-family:var(--serif);font-size:22px;color:var(--ivory);text-align:right}
-#pricing .ex-rows .sum dt,#pricing .ex-rows .sum dd:last-child{color:var(--gold)}
+#pricing .ex-rows .grp{display:block;padding:24px 0 6px;border-bottom:0}
+#pricing .ex-rows .grp:first-child{padding-top:0}
+#pricing .ex-rows .grp dt{font-family:var(--sans);font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
 #pricing .ex-src{grid-column:2;margin-top:16px;font-size:15px;color:var(--mist)}
 @media(max-width:760px){#pricing .example{grid-template-columns:1fr;gap:24px}#pricing .ex-rows>div{grid-template-columns:1fr auto}#pricing .ex-rows dd:nth-child(2){display:none}#pricing .ex-src{grid-column:1}}
 #pricing .card{background:var(--night2);border-top-color:var(--gold)}
@@ -573,12 +575,14 @@ footer .logo{color:var(--ivory);font-size:17px}
     <div class="example">
       <div class="ex-head"><span class="tag">Case example</span><h3>A fashion <em>brand</em></h3><p>One new collection, apparel only. About 29,500 visits a month.</p></div>
       <dl class="ex-rows">
+        <div class="grp"><dt>To start</dt></div>
         <div><dt>Onboarding</dt><dd>One-off</dd><dd>&euro;500</dd></div>
+        <div class="grp"><dt>Per collection</dt></div>
         <div><dt>Collection set-up</dt><dd>About 81 pieces &times; &euro;10</dd><dd>&euro;810</dd></div>
-        <div class="sum"><dt>Total to start</dt><dd></dd><dd>&euro;1,310</dd></div>
-        <div><dt>Try-ons, 1% of visits</dt><dd>295 a month &times; &euro;0.15</dd><dd>&euro;44 a month</dd></div>
-        <div><dt>Try-ons, 5% of visits</dt><dd>1,475 a month &times; &euro;0.15</dd><dd>&euro;221 a month</dd></div>
-        <div><dt>Try-ons, 10% of visits</dt><dd>2,950 a month &times; &euro;0.15</dd><dd>&euro;443 a month</dd></div>
+        <div class="grp"><dt>Operational, per month</dt></div>
+        <div><dt>Try-ons, 1% of visits</dt><dd>295 &times; &euro;0.15</dd><dd>&euro;44</dd></div>
+        <div><dt>Try-ons, 5% of visits</dt><dd>1,475 &times; &euro;0.15</dd><dd>&euro;221</dd></div>
+        <div><dt>Try-ons, 10% of visits</dt><dd>2,950 &times; &euro;0.15</dd><dd>&euro;443</dd></div>
       </dl>
     </div>
   </div>
