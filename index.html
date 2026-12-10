@@ -376,6 +376,70 @@ footer .logo{color:var(--ivory);font-size:17px}
   .case .body{padding:32px 24px 36px}
   .back-to-top{width:42px;height:42px;right:16px;bottom:16px}
 }
+/* MOBILE: keep last, the #id rules above otherwise win */
+.menu-btn{display:none}
+@media(max-width:1180px){
+  .nav{grid-template-columns:1fr auto auto}
+  .menu-btn{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;width:44px;height:44px;background:none;border:0;padding:0;cursor:pointer;color:var(--ivory)}
+  .menu-btn i{display:block;width:24px;height:1px;background:currentColor;transition:transform .3s}
+  .nav.open{background:var(--night)}
+  .nav.open .menu-btn i:first-child{transform:translateY(3.5px) rotate(45deg)}
+  .nav.open .menu-btn i:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+  .nav.open .nav-links{display:flex;flex-direction:column;justify-content:flex-start;gap:0;position:absolute;top:100%;left:0;right:0;background:var(--night);padding:8px 20px 24px;max-height:calc(100vh - 80px);overflow-y:auto}
+  .nav.open .nav-links a{padding:15px 0;font-size:15px;border-bottom:1px solid rgba(244,239,231,.14)}
+  section[id]{scroll-margin-top:70px}
+}
+@media(max-width:1000px){
+  #creators .creators,#about .about{grid-template-columns:minmax(0,1fr);gap:32px}
+  #about{padding:48px 0}
+  .head{gap:24px}
+  #creators .pic img{aspect-ratio:auto 3/2}
+}
+@media(max-width:600px){
+  .label{letter-spacing:3px;gap:12px;margin-bottom:18px}
+  .label::before,.join .label::after{width:28px;flex:none}
+  .hero{padding-top:104px}
+  .hero h1{font-size:44px;letter-spacing:-1px;margin-bottom:24px}
+  .hero p{font-size:18px;margin-bottom:32px}
+  .hero-grid{gap:40px}
+  .hero-frame{padding:10px 10px 0}
+  .hero-frame .cap{padding:14px 4px}
+  .ribbon{margin-top:44px}
+  .ribbon span{font-size:22px;padding:18px 0}
+  .ribbon span::after{margin:0 24px}
+  h2{font-size:36px;letter-spacing:-.5px}
+  .head{margin-bottom:32px}
+  .service{gap:28px}
+  .service .side h2{margin-bottom:20px}
+  #why .side h2{margin-bottom:0}
+  .service .side .btn{width:100%;text-align:center}
+  .trio{gap:16px}
+  .card{padding:28px 24px}
+  .card .n{font-size:48px;margin-bottom:14px}
+  .card h3{font-size:28px;margin-bottom:8px}
+  .row{grid-template-columns:32px 1fr;gap:12px;padding:24px 0}
+  .row .n{font-size:22px;line-height:1.35}
+  .row h3{font-size:26px;margin-bottom:6px}
+  #creators .row{grid-template-columns:32px 1fr;gap:12px}
+  #problem-quote .quote{gap:24px}
+  .cases{gap:24px}
+  .case .body{padding:28px 24px}
+  .case h3{font-size:34px;margin-bottom:10px}
+  .case p{margin-bottom:24px}
+  #creators .cap{flex-wrap:wrap;gap:4px 16px}
+  #faq summary{grid-template-columns:32px 1fr 20px;padding:20px 0}
+  #faq .row h3{font-size:23px;line-height:1.2}
+  #faq .row p{padding:0 0 20px 44px}
+  .join .lead{margin-bottom:32px}
+  .field input,.field select{min-height:48px}
+  #pricing .example{margin-top:32px;padding-top:32px}
+  #pricing .ex-rows>div:not(.grp){grid-template-columns:1fr auto;gap:0 16px}
+  #pricing .ex-rows dd:nth-child(2){display:block;grid-column:1;grid-row:2;font-size:15px}
+  #pricing .ex-rows dd:last-child{grid-column:2;grid-row:1}
+  #about .fact{grid-template-columns:1fr;gap:2px}
+  footer{flex-direction:column;align-items:flex-start;padding-right:76px}
+  .back-to-top{width:46px;height:46px}
+}
 </style>
 </head>
 <body>
@@ -393,6 +457,7 @@ footer .logo{color:var(--ivory);font-size:17px}
     <a href="#about">About</a>
   </div>
   <a href="#join" class="btn-line"><span class="long">Request a </span>demo</a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
 </nav>
 
 <!-- HERO -->
@@ -624,6 +689,9 @@ footer .logo{color:var(--ivory);font-size:17px}
   var b=document.querySelector('.back-to-top'),n=document.getElementById('nav');
   function f(){var y=window.scrollY;b.classList.toggle('show',y>400);n.classList.toggle('solid',y>40)}
   window.addEventListener('scroll',f);f();
+  var m=n.querySelector('.menu-btn');
+  m.addEventListener('click',function(){m.setAttribute('aria-expanded',n.classList.toggle('open'))});
+  n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');m.setAttribute('aria-expanded',false)})});
   var sel=document.getElementById('regtype');
   document.querySelectorAll('.reg').forEach(function(a){a.addEventListener('click',function(){sel.value=a.getAttribute('data-type')})});
   var form=document.getElementById('reg'),ok=document.getElementById('ok');
