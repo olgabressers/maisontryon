@@ -340,6 +340,9 @@ h2 em,h1 em,h3 em{font-style:italic;color:var(--bronze)}
 .hero-grid>*,.head>*,.service>*,.creators>*,.cases>*,.about>*,.quote>*,.trio>*,.why>*{min-width:0}
 footer{background:var(--night);color:var(--mist);padding:40px 48px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px 32px;font-size:14px}
 footer .logo{color:var(--ivory);font-size:17px}
+footer .mail{color:var(--gold);font-size:16px;text-decoration:none;padding:10px 0}
+footer .mail:hover{text-decoration:underline}
+@media(min-width:1001px){footer{display:grid;grid-template-columns:1fr auto;gap:8px 32px;padding-right:100px}footer .mail,footer>:last-child{justify-self:end}}
 
 .back-to-top{position:fixed;right:26px;bottom:26px;width:50px;height:50px;border:1px solid var(--gold);background:var(--gold);color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:20px;text-decoration:none;z-index:200;opacity:0;pointer-events:none;transition:opacity .3s,background .3s,color .3s}
 .back-to-top.show{opacity:1;pointer-events:auto}
@@ -649,6 +652,7 @@ footer .logo{color:var(--ivory);font-size:17px}
 
 <footer>
   <span class="logo">Maison Try-On</span>
+  <a href="mailto:contact@maisontryon.com" class="mail">contact@maisontryon.com</a>
   <span>&copy; All rights reserved. Maison Try-On is part of INVESTATE GROUP PTE. LTD., 68 Circular Road #02-01, Singapore.</span>
   <span>Imagery and models on this site are AI-generated.</span>
 </footer>
